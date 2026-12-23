@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>STADIVRA</title><link rel="icon" href="assets/icons/logo.svg"><link rel="stylesheet" href="style.css"></head><body>
+<nav><b><img src="assets/icons/logo.svg" alt="">STADIVRA</b><button data-go="home">Home</button><button data-go="events">Events</button><button data-go="concerts">Concerts</button><button data-go="tickets">My Tickets</button><button data-go="profile" aria-label="Profile" class="me">👤</button></nav>
+<main><section id="stage"><canvas id="c" aria-label="3D stadium. Drag to rotate, scroll to zoom."></canvas>
+<header><h1>SOLARA · AFTERGLOW TOUR</h1><p>Halcyon Stadium, Sat 24 July 2027, doors 18:00</p></header>
+<ol id="steps"><li>Pick a section</li><li>Pick your seats</li><li>Pay</li></ol>
+<div id="prices" class="glass"></div><div id="tip" class="glass" hidden></div>
+<div id="map" hidden><svg id="seats" viewBox="0 0 600 400"></svg><div id="legend" class="glass"><span style="--k:#3b82f6">Available</span><span style="--k:#a855f7">VIP</span><span style="--k:#22c55e">Selected</span><span style="--k:#ef4444">Sold</span></div></div>
+<div id="tools" class="glass"><button id="back">All sections</button><select id="pick" aria-label="Choose a section"></select><button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button></div></section>
+<aside class="glass"><p>Solara, Afterglow Tour</p><h2 id="sec">Pick a section</h2><p id="info">Hover over the stadium, then click to choose seats.</p><button id="view" hidden>See the view from here</button><ul id="list"></ul><p><span id="n">0</span> <span id="unit">seats</span> selected</p><div id="total">£0</div><button id="book" class="cta" disabled>BOOK TICKETS</button><small>Demo only. No real tickets are sold.</small></aside></main>
+<dialog id="dlg"><div id="body"></div><form method="dialog"><button class="cta">Close</button></form></dialog>
+<script src="script.js"></script></body></html>
